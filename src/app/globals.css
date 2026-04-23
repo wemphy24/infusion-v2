@@ -1,26 +1,126 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* Pinterest-inspired color palette */
+  --brand-red: #e60023;
+  --text-primary: #211922;
+  --text-secondary: #62625b;
+  --text-muted: #91918c;
+  --bg-sand: #e5e5e0;
+  --bg-warm-light: #e0e0d9;
+  --bg-fog: #f6f6f3;
+  --brand-gray: #f5f5f7;
+  --brand-green: #27a599;
+  --bg-dark: #33332e;
+  --border-warm: #91918c;
+  --focus-blue: #435ee5;
+  --link-blue: #2b48d4;
+
+  /* Typography */
+  --font-sans:
+    -apple-system, system-ui, "Segoe UI", Roboto, "Oxygen-Sans",
+    "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", Ubuntu, Cantarell,
+    "Fira Sans", "Droid Sans", "Helvetica Neue", Helvetica, sans-serif;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-brand-red: var(--brand-red);
+  --color-text-primary: var(--text-primary);
+  --color-text-secondary: var(--text-secondary);
+  --color-text-muted: var(--text-muted);
+  --color-bg-sand: var(--bg-sand);
+  --color-bg-warm-light: var(--bg-warm-light);
+  --color-bg-fog: var(--bg-fog);
+  --color-brand-gray: var(--brand-gray);
+  --color-brand-green: var(--brand-green);
+  --color-bg-dark: var(--bg-dark);
+  --color-border-warm: var(--border-warm);
+  --color-focus-blue: var(--focus-blue);
+  --color-link-blue: var(--link-blue);
+  --font-sans: var(--font-sans);
+
+  --color-ink: #0a2540;
+  --color-ink-deep: #061829;
+  --color-gold: #c9a961;
+  --color-paper: #fafaf7;
+  --color-paper-stone: #f1eee6;
+  --color-sage: #2d7a4f;
+  --color-sage-soft: #e8f2ec;
+  --color-line: #e5e3dc;
+  --color-text-primary: #1a1a1a;
+  --color-text-secondary: #595959;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: #ffffff;
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Typography utilities */
+.text-display-hero {
+  font-size: 70px;
+  font-weight: 600;
+  line-height: normal;
+  letter-spacing: normal;
+}
+
+.text-section-heading {
+  font-size: 28px;
+  font-weight: 700;
+  line-height: normal;
+  letter-spacing: -1.2px;
+}
+
+.text-body {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.4;
+}
+
+.text-caption-bold {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.text-caption {
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.text-button {
+  font-size: 12px;
+  font-weight: 400;
+}
+
+/* Responsive text scaling */
+@media (max-width: 768px) {
+  .text-display-hero {
+    font-size: 40px;
+  }
+
+  .text-section-heading {
+    font-size: 24px;
+  }
+}
+
+@media (max-width: 480px) {
+  .text-display-hero {
+    font-size: 32px;
+  }
+
+  .text-section-heading {
+    font-size: 20px;
+  }
 }
